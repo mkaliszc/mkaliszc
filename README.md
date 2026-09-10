@@ -20,11 +20,11 @@ Currently at 42 School, focusing on systems, networking and cybersecurity, and p
 
 Open to a work-study position (alternance) in cybersecurity. Feel free to reach out.
 
-## What I'm working on
+## What I worked on
 
 <table>
 <tr>
-<th align="center">🔐 Security</th>
+<th align="center">🛡️​ Security</th>
 <th align="center">🖥️ Systems & Infrastructure</th>
 </tr>
 <tr valign="top">
