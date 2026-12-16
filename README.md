@@ -70,21 +70,21 @@ A real-time multiplayer Pong web app (TypeScript, Fastify, WebSocket, JWT, Maria
 ## Tech
 
 <p align="center">
-    <img src="./assets/c-original.svg" width="42" height="42" alt="C">&nbsp;
-    <img src="./assets/cplusplus-original.svg" width="42" height="42" alt="C++">&nbsp;
-    <img src="./assets/python-original.svg" width="42" height="42" alt="Python">&nbsp;
-    <img src="./assets/bash-original.svg" width="42" height="42" alt="Bash">&nbsp;
-    <img src="./assets/typescript-original.svg" width="42" height="42" alt="TypeScript">&nbsp;
-    <img src="./assets/nodejs-original-wordmark.svg" width="42" height="42" alt="Node.js">&nbsp;
-    <img src="./assets/mariadb-original.svg" width="42" height="42" alt="MariaDB">&nbsp;
-    <img src="./assets/git-original.svg" width="42" height="42" alt="Git">
+    <img src="./assets/c-original.svg" width="52" height="52" alt="C">&nbsp;
+    <img src="./assets/cplusplus-original.svg" width="52" height="52" alt="C++">&nbsp;
+    <img src="./assets/python-original.svg" width="52" height="52" alt="Python">&nbsp;
+    <img src="./assets/bash-original.svg" width="52" height="52" alt="Bash">&nbsp;
+    <img src="./assets/typescript-original.svg" width="52" height="52" alt="TypeScript">&nbsp;
+    <img src="./assets/nodejs-original-wordmark.svg" width="52" height="52" alt="Node.js">&nbsp;
+    <img src="./assets/mariadb-original.svg" width="52" height="52" alt="MariaDB">&nbsp;
+    <img src="./assets/git-original.svg" width="52" height="52" alt="Git">
     <br>
-    <img src="./assets/linux-original.svg" width="42" height="42" alt="Linux">&nbsp;
-    <img src="./assets/ubuntu-original.svg" width="42" height="42" alt="Ubuntu">&nbsp;
-    <img src="./assets/docker-original.svg" width="42" height="42" alt="Docker">&nbsp;
-    <img src="./assets/kubernetes-original.svg" width="42" height="42" alt="Kubernetes">&nbsp;
-    <img src="./assets/vagrant-original.svg" width="42" height="42" alt="Vagrant">&nbsp;
-    <img src="./assets/vscode-original.svg" width="42" height="42" alt="VS Code">
+    <img src="./assets/linux-original.svg" width="52" height="52" alt="Linux">&nbsp;
+    <img src="./assets/ubuntu-original.svg" width="52" height="52" alt="Ubuntu">&nbsp;
+    <img src="./assets/docker-original.svg" width="52" height="52" alt="Docker">&nbsp;
+    <img src="./assets/kubernetes-original.svg" width="52" height="52" alt="Kubernetes">&nbsp;
+    <img src="./assets/vagrant-original.svg" width="52" height="52" alt="Vagrant">&nbsp;
+    <img src="./assets/vscode-original.svg" width="52" height="52" alt="VS Code">
 </p>
 
 **Systems** - C, C++, x86-64 assembly, Linux internals
