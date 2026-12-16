@@ -33,8 +33,17 @@ Open to a work-study position (alternance) in cybersecurity. Feel free to reach 
 **[Rainfall](https://github.com/mkaliszc/Rainfall)**
 SUID binary exploitation exercises; hands-on privilege escalation on Linux, from a misconfigured permission to a working exploit chain.
 
+**[Snow-Crash](https://github.com/mkaliszc/Snow-Crash)**
+A hardened VM solved level by level (setuid binaries, leaked secrets, injectable services); each level ships with a reproducible exploit script and write-up.
+
 **[FT_malcolm](https://github.com/mkaliszc/FT_malcolm)**
 Introduction to ARP spoofing/poisoning; got me comfortable reading raw traffic and reasoning about trust at the network layer.
+
+**[Woody-Woodpacker](https://github.com/mkaliszc/Woody-Woodpacker)**
+An x86-64 ELF packer: encrypts `.text` (XTEA in CTR mode), injects a self-decrypting assembly stub and reroutes the entry point; the packed binary still runs exactly like the original.
+
+**[ft_ssl](https://github.com/mkaliszc/ft_ssl)**
+MD5 and SHA-256 rewritten from scratch in C, behind an OpenSSL-like CLI built to take further commands (base64, DES, RSA).
 
 </td>
 <td width="50%">
@@ -42,8 +51,17 @@ Introduction to ARP spoofing/poisoning; got me comfortable reading raw traffic a
 **[KFS-1-4](https://github.com/mkaliszc/KFS-1-4)**
 "Kernel From Scratch": booting and extending a minimal x86 kernel; forced me to understand what an OS actually provides underneath everything else.
 
+**[ft_ls](https://github.com/mkaliszc/ft_ls) · [Minishell](https://github.com/mkaliszc/Minishell)**
+`ls` and a bash-like shell rebuilt in C; file metadata and permission bits on one side, processes, pipes, redirections and signals on the other.
+
+**[Inception](https://github.com/mkaliszc/Inception) → [cloud-1](https://github.com/mkaliszc/42-cloud1)**
+A Docker Compose stack (NGINX, WordPress, MariaDB) built by hand, then deployed automatically to a remote server with Ansible, with HTTPS through Caddy and Cloudflare.
+
 **[IoT](https://github.com/mkaliszc/IoT)**
 "Inception of Things": a Kubernetes cluster automated with Vagrant & K3s; first real exposure to infra-as-code and orchestration.
+
+**[ft_transcendence](https://github.com/mkaliszc/ft_transcendence)**
+A real-time multiplayer Pong web app (TypeScript, Fastify, WebSocket, JWT, MariaDB); I also took on the project lead role, coordinating the team.
 
 </td>
 </tr>
