@@ -87,10 +87,10 @@ A real-time multiplayer Pong web app (TypeScript, Fastify, WebSocket, JWT, Maria
     <img src="./assets/vscode-original.svg" width="52" height="52" alt="VS Code">
 </p>
 
-**Systems** - C, C++, x86-64 assembly, Linux internals
-**Security** - network & web exploitation, privilege escalation, reverse engineering fundamentals
-**Infrastructure** - Docker, Kubernetes, Vagrant, network configuration
-**Also used** - TypeScript / Node.js, MariaDB
+**Systems** - x86-64 assembly, kernel internals (paging, interrupts), ELF format, Unix processes & signals<br>
+**Security** - binary exploitation, reverse engineering, privilege escalation, ARP spoofing, cryptography<br>
+**Infrastructure** - Ansible, Docker Compose, K3s, infrastructure as code<br>
+**Web** - Fastify, WebSocket, JWT authentication
 
 ---
 
