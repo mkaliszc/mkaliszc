@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-    <strong>Cybersecurity student @ 42 — systems, networking &amp; offensive security</strong>
+    <strong>Cybersecurity student @ 42 - systems, networking &amp; offensive security</strong>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## About
 
-I work at the layer where software meets the machine — memory, kernels, protocols — and I'm learning to break things at the layer where systems meet people. The two feed each other: understanding how an attack actually works is what turns a defense into something more than a checklist.
+I work at the layer where software meets the machine - memory, kernels, protocols - and I'm learning to break things at the layer where systems meet people. The two feed each other: understanding how an attack actually works is what turns a defense into something more than a checklist.
 
 Currently at 42 School, focusing on systems, networking and cybersecurity, and practicing offensive security on Hack The Box alongside the curriculum.
 
@@ -78,16 +78,21 @@ A real-time multiplayer Pong web app (TypeScript, Fastify, WebSocket, JWT, Maria
     <img src="./assets/git-original.svg" width="42" height="42" alt="Git">&nbsp;
     <img src="./assets/docker-original.svg" width="42" height="42" alt="Docker">&nbsp;
     <img src="./assets/kubernetes-original.svg" width="42" height="42" alt="Kubernetes">&nbsp;
-    <img src="./assets/vagrant-original.svg" width="42" height="42" alt="Vagrant">
+    <img src="./assets/vagrant-original.svg" width="42" height="42" alt="Vagrant">&nbsp;
+    <img src="./assets/typescript-original.svg" width="42" height="42" alt="TypeScript">&nbsp;
+    <img src="./assets/nodejs-original-wordmark.svg" width="42" height="42" alt="Node.js">&nbsp;
+    <img src="./assets/mariadb-original.svg" width="42" height="42" alt="MariaDB">&nbsp;
+    <img src="./assets/ubuntu-original.svg" width="42" height="42" alt="Ubuntu">&nbsp;
+    <img src="./assets/vscode-original.svg" width="42" height="42" alt="VS Code">
 </p>
 
-**Systems** — C, C++, x86-64 assembly, Linux internals
-**Security** — network & web exploitation, privilege escalation, reverse engineering fundamentals
-**Infrastructure** — Docker, Kubernetes, Vagrant, network configuration
-**Also used** — TypeScript / Node.js, MariaDB
+**Systems** - C, C++, x86-64 assembly, Linux internals
+**Security** - network & web exploitation, privilege escalation, reverse engineering fundamentals
+**Infrastructure** - Docker, Kubernetes, Vagrant, network configuration
+**Also used** - TypeScript / Node.js, MariaDB
 
 ---
 
 ## 🎮 Beyond the code
 
-I like being put to the test — reflection, memory, reflex, doesn't matter which. What keeps me hooked is questioning my own build: how to optimize it, and what I actually have on hand to make it work. FromSoftware's catalogue (Elden Ring, Sekiro, Dark Souls), roguelites like Isaac and Skul, Terraria's build-crafting, Metroidvanias like Hollow Knight / Silksong, and puzzle games like The Witness all hit that spot.
+I like being put to the test - reflection, memory, reflex, doesn't matter which. What keeps me hooked is questioning my own build: how to optimize it, and what I actually have on hand to make it work. FromSoftware's catalogue (Elden Ring, Sekiro, Dark Souls), roguelites like Isaac and Skul, Terraria's build-crafting, Metroidvanias like Hollow Knight / Silksong, and puzzle games like The Witness all hit that spot.
